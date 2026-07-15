@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <title>安裝 Novel</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, -apple-system, sans-serif; }
+    body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; line-height: 1.75; }
+    header { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; }
+    header img { width: 5.5rem; height: 5.5rem; border-radius: 1.2rem; }
+    h1, h2, h3 { line-height: 1.3; }
+    h2 { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #8888; }
+    li { margin-bottom: 0.7rem; }
+    .notice, .source { padding: 1rem; border: 1px solid #8888; border-radius: 0.8rem; }
+    .notice { background: #f4b40018; }
+    .source { display: flex; align-items: center; gap: 0.75rem; }
+    code { flex: 1; overflow-wrap: anywhere; user-select: all; }
+    button { padding: 0.65rem 0.9rem; border: 0; border-radius: 0.6rem; background: #0879cd; color: white; font-weight: 600; cursor: pointer; }
+    a { color: #0879cd; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="assets/icon.png" alt="Novel 應用程式圖示">
+    <div>
+      <h1>安裝 Novel</h1>
+      <p>適用於 iOS 18.0 或更新版本，透過 AltStore Classic 免費安裝。</p>
+    </div>
+  </header>
+
+  <div class="notice">
+    <strong>開始前請先了解：</strong>使用免費 Apple ID 安裝的應用程式通常每 7 天需要更新簽署一次，而且同一部裝置最多只能同時啟用 3 個側載應用程式。只要電腦上的 AltServer 持續執行，AltStore 通常會在背景自動更新簽署。
+  </div>
+
+  <h2>準備項目</h2>
+  <ul>
+    <li>一部使用 iOS 18.0 或更新版本的 iPhone 或 iPad。</li>
+    <li>一部 Mac 或 Windows 電腦，以及可連接裝置的 USB 傳輸線。</li>
+    <li>一組可正常登入的 Apple ID。安裝時輸入的帳號資料會由 AltServer 傳送給 Apple 進行簽署。</li>
+    <li>電腦與 iPhone 最好連接同一個私人 Wi-Fi；學校、公司或公共 Wi-Fi 可能會阻擋裝置互相連線。</li>
+  </ul>
+
+  <h2>第一步：在電腦安裝 AltServer</h2>
+
+  <h3>使用 Mac</h3>
+  <ol>
+    <li>從 <a href="https://altstore.io/" rel="nofollow">AltStore 官方網站</a>下載 macOS 版 AltServer。</li>
+    <li>將 <code>AltServer.app</code> 移到「應用程式」資料夾，再開啟 AltServer。開啟後，螢幕上方選單列會出現 AltServer 圖示。</li>
+    <li>使用 USB 傳輸線連接 iPhone，將 iPhone 解鎖；若手機或 Finder 詢問是否信任，兩邊都選擇「信任」。</li>
+    <li>在 Finder 左側選擇 iPhone，勾選「連接 Wi-Fi 時顯示此 iPhone」，再按「套用」。</li>
+    <li>按一下 Mac 選單列的 AltServer 圖示，選擇「Install AltStore」，再選擇你的 iPhone。</li>
+    <li>依畫面輸入 Apple ID 與密碼，等待 Mac 顯示安裝成功通知。</li>
+  </ol>
+  <p><a href="https://faq.altstore.io/altstore-classic/how-to-install-altstore-macos" rel="nofollow">查看 AltStore 官方 Mac 圖文教學</a></p>
+
+  <h3>使用 Windows</h3>
+  <ol>
+    <li>先安裝 Apple 官網提供的 iTunes 與 iCloud；不要使用 Microsoft Store 版本。</li>
+    <li>從 <a href="https://altstore.io/" rel="nofollow">AltStore 官方網站</a>下載 Windows 版 AltServer，解壓縮後執行 <code>Setup.exe</code>。</li>
+    <li>在開始功能表找到 AltServer，按滑鼠右鍵並選擇「以系統管理員身分執行」。若防火牆詢問，允許 AltServer 使用私人網路。</li>
+    <li>使用 USB 傳輸線連接並解鎖 iPhone；若詢問是否信任，選擇「信任」。</li>
+    <li>開啟 iTunes，選擇 iPhone，勾選「透過 Wi-Fi 與此 iPhone 同步」，再按「套用」。</li>
+    <li>按一下工作列右下角的 AltServer 圖示，選擇「Install AltStore」，再選擇你的 iPhone。</li>
+    <li>依畫面輸入 Apple ID 與密碼，等待 Windows 顯示安裝成功通知。</li>
+  </ol>
+  <p><a href="https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows" rel="nofollow">查看 AltStore 官方 Windows 圖文教學</a></p>
+
+  <h2>第二步：在 iPhone 信任 AltStore</h2>
+  <ol>
+    <li>開啟「設定」→「一般」→「VPN 與裝置管理」。不同 iOS 版本也可能顯示為「描述檔與裝置管理」。</li>
+    <li>在「開發者 App」下方點選你的 Apple ID，按「信任」，再按一次「信任」確認。</li>
+    <li>開啟「設定」→「隱私權與安全性」→「開發者模式」，將開發者模式開啟。</li>
+    <li>依指示重新啟動 iPhone；重新開機後再次確認啟用開發者模式。</li>
+    <li>回到主畫面並開啟 AltStore。若能正常進入 AltStore，即代表安裝完成。</li>
+  </ol>
+
+  <h2>第三步：加入 Novel 來源</h2>
+  <ol>
+    <li>確認電腦上的 AltServer 仍在執行，而且電腦與 iPhone 位於同一個 Wi-Fi。若無法互相連線，先用 USB 傳輸線保持連接。</li>
+    <li>按下方的「複製來源網址」。</li>
+    <li>在 iPhone 開啟 AltStore，進入「Sources（來源）」分頁。</li>
+    <li>按右上角的「＋」或「Add Source（加入來源）」。</li>
+    <li>貼上剛才複製的網址，確認加入「Woodo 應用程式」。</li>
+  </ol>
+  <div class="source">
+    <code id="source-url">https://woodoforum.github.io/novel-altstore/source.json</code>
+    <button type="button" id="copy-source">複製來源網址</button>
+  </div>
+
+  <h2>第四步：安裝 Novel</h2>
+  <ol>
+    <li>加入來源後，在 AltStore 的「Browse（瀏覽）」中找到 Novel。</li>
+    <li>點進 Novel 頁面，按「FREE」或「INSTALL」。</li>
+    <li>若 AltStore 要求登入，使用安裝 AltStore 時的同一組 Apple ID。</li>
+    <li>保持 iPhone 解鎖，等待下載與簽署完成。完成後主畫面會出現 Novel 圖示。</li>
+    <li>第一次開啟 Novel 時，只有在使用 QR Code 掃描功能時才需要允許相機權限。</li>
+  </ol>
+
+  <h2>每週更新簽署</h2>
+  <ol>
+    <li>至少每 7 天讓電腦開機一次，並保持 AltServer 執行。</li>
+    <li>讓電腦與 iPhone 連接同一個 Wi-Fi，或直接用 USB 傳輸線連接。</li>
+    <li>在 iPhone 開啟 AltStore →「My Apps」，按「Refresh All」。</li>
+    <li>確認 Novel 旁的剩餘天數重新增加。若已過期，也可以先啟動 AltServer，再重新執行更新。</li>
+  </ol>
+
+  <h2>遇到問題時</h2>
+  <ul>
+    <li>先確認 iPhone 已解鎖、電腦與手機互相信任，且 AltServer 正在執行。</li>
+    <li>若顯示找不到 AltServer，改用 USB 傳輸線直接連接後再試一次。</li>
+    <li>Windows 使用者請確認 iTunes 與 iCloud 來自 Apple 官網，並允許 AltServer 通過防火牆。</li>
+    <li>仍無法解決時，請查看 <a href="https://faq.altstore.io/altstore-classic/troubleshooting-guide" rel="nofollow">AltStore 官方疑難排解</a>。</li>
+  </ul>
+
+  <script>
+    document.getElementById('copy-source').addEventListener('click', async function () {
+      const url = document.getElementById('source-url').textContent;
+      await navigator.clipboard.writeText(url);
+      this.textContent = '已複製';
+    });
+  </script>
+</body>
+</html>
