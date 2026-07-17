@@ -21,11 +21,11 @@
         {
           "version": "1.0.0",
           "buildVersion": "1",
-          "date": "2026-07-16",
+          "date": "2026-07-17",
           "localizedDescription": "第一個公開版本。",
           "downloadURL": "https://github.com/woodoforum/novel-altstore/releases/download/v1.0.0/Novel-1.0.0.ipa",
           "size": 14169331,
-          "sha256": "92f0d8bb0a92ada92b8ceffac91d6530d48e9f7bc898e9c8c3861884bf099216",
+          "sha256": "c1da33f5d10cd6709014bb4f9aa3618608c7b802e42febcea4ba47cbaf2ee96a",
           "minOSVersion": "18.0"
         }
       ],
