@@ -19,6 +19,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.1",
+          "buildVersion": "1",
+          "date": "2026-07-25",
+          "localizedDescription": "版本更新。",
+          "downloadURL": "https://github.com/woodoforum/novel-altstore/releases/download/v1.0.1/Novel-1.0.1.ipa",
+          "size": 14179899,
+          "sha256": "24f1c5aeec41acb58555c504e1735e78b8261e006959af732fadff40462bd54c",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-07-17",
